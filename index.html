@@ -1,0 +1,118 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="See the day through Ezanlar. Explore prayer times, a Qibla compass and a digital dhikr counter for Android.">
+  <meta name="theme-color" content="#101924">
+  <title>Ezanlar — From dawn to night</title>
+  <link rel="icon" href="images/app_icon.webp">
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main" data-copy="skip">Skip to content</a>
+  <header class="site-header">
+    <div class="shell header-layout">
+      <a class="brand" href="#main"><img src="images/app_icon.webp" width="38" height="38" alt=""> Ezanlar</a>
+      <nav aria-label="Main navigation">
+        <a href="#main" data-copy="day">Prayer times</a>
+        <a href="#qibla" data-copy="qibla">Qibla</a>
+        <a href="#dhikr" data-copy="dhikr">Dhikr</a>
+      </nav>
+      <div class="header-actions">
+        <label class="locale">
+          <span class="sr-only" data-copy="language">Language</span>
+          <select id="language">
+            <option value="en" lang="en">English</option>
+            <option value="tr" lang="tr">Türkçe</option>
+            <option value="de" lang="de">Deutsch</option>
+            <option value="ar" lang="ar">العربية</option>
+          </select>
+        </label>
+        <a class="header-download" href="https://play.google.com/store/apps/details?id=com.vakit.app.ezanlar"><span data-copy="get">Get the app</span> <span aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="scene" aria-hidden="true">
+        <img class="scene-image active" src="images/aksam_bg.webp" alt="" fetchpriority="high">
+        <img class="scene-image" alt="">
+      </div>
+      <div class="shell hero-layout">
+        <div class="hero-copy">
+          <p class="kicker hero-kicker"><span class="spark"></span><span data-copy="kicker">PRAYER TIMES FOR ANDROID</span></p>
+          <h1 id="hero-title"><span data-copy="headline">Find your moment</span><em data-copy="headline2">for prayer.</em></h1>
+          <p class="hero-lead" data-copy="lead">Follow your local prayer times, find the Qibla and keep count of your dhikr.</p>
+          <a class="button button-primary" href="https://play.google.com/store/apps/details?id=com.vakit.app.ezanlar"><span class="play-icon" aria-hidden="true"></span><span data-copy="play">Get it on Google Play</span></a>
+        </div>
+
+        <div class="day-picker">
+          <div class="picker-heading">
+            <p data-copy="choose">Explore the day</p>
+            <p id="phase-status" role="status"><span class="spark"></span><span id="phase-label">Maghrib · Sunset</span></p>
+          </div>
+          <div class="phases" role="group" aria-label="Explore the day" data-label="choose">
+            <button type="button" data-phase="0" aria-pressed="false"><span class="phase-mark" aria-hidden="true">◒</span><span data-copy="fajr">Fajr</span></button>
+            <button type="button" data-phase="1" aria-pressed="false"><span class="phase-mark" aria-hidden="true">◑</span><span data-copy="sunrise">Sunrise</span></button>
+            <button type="button" data-phase="2" aria-pressed="false"><span class="phase-mark" aria-hidden="true">☀</span><span data-copy="dhuhr">Dhuhr</span></button>
+            <button type="button" data-phase="3" aria-pressed="false"><span class="phase-mark" aria-hidden="true">◕</span><span data-copy="asr">Asr</span></button>
+            <button type="button" data-phase="4" aria-pressed="true"><span class="phase-mark" aria-hidden="true">◓</span><span data-copy="maghrib">Maghrib</span></button>
+            <button type="button" data-phase="5" aria-pressed="false"><span class="phase-mark" aria-hidden="true">☾</span><span data-copy="isha">Isha</span></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="qibla" class="qibla-section shell">
+      <div class="qibla-copy" data-reveal>
+        <p class="kicker" data-copy="qibla">Qibla</p>
+        <h2 data-copy="qTitle">Find the direction to Mecca.</h2>
+        <p data-copy="qBody">Open the Qibla compass to orient yourself for prayer, wherever your day takes you.</p>
+      </div>
+      <figure class="qibla-art" data-reveal>
+        <img class="qibla-landscape" src="images/yatsi_bg.webp" loading="lazy" alt="">
+        <div class="qibla-orbit" aria-hidden="true"></div>
+        <img class="qibla-phone" src="images/app-qibla.png" loading="lazy" alt="The Qibla compass in Ezanlar" data-alt="qAlt">
+      </figure>
+    </section>
+
+    <section id="dhikr" class="dhikr-section">
+      <div class="shell dhikr-layout">
+        <div class="dhikr-copy" data-reveal>
+          <p class="kicker" data-copy="dhikr">Dhikr</p>
+          <h2 data-copy="dTitle">Count your dhikr at your own pace.</h2>
+          <p data-copy="dBody">Try the counter here. In the app, it’s always close at hand.</p>
+          <img class="beads" src="images/tesbih.webp" loading="lazy" alt="">
+        </div>
+        <div class="counter" data-reveal>
+          <div class="counter-top">
+            <span data-copy="demo">Counter preview</span>
+            <button type="button" id="reset" data-copy="reset" disabled>Reset</button>
+          </div>
+          <output id="count" aria-live="polite" aria-label="Dhikr count" data-label="count">0</output>
+          <button type="button" id="increment" class="button counter-button"><span aria-hidden="true">+</span><span data-copy="tap">Tap to count</span></button>
+        </div>
+      </div>
+    </section>
+
+    <section class="closing shell">
+      <div>
+        <h2 data-copy="end">Ezanlar for Android</h2>
+        <p data-copy="endBody">Available in English, Türkçe, Deutsch and العربية.</p>
+      </div>
+      <a class="button button-primary" href="https://play.google.com/store/apps/details?id=com.vakit.app.ezanlar"><span class="play-icon" aria-hidden="true"></span><span data-copy="play">Get it on Google Play</span></a>
+    </section>
+  </main>
+
+  <footer>
+    <div class="shell footer-layout">
+      <a class="brand" href="#main"><img src="images/app_icon.webp" width="32" height="32" alt=""> Ezanlar</a>
+      <a href="mailto:software19951995@gmail.com" data-copy="contact">Contact</a>
+    </div>
+  </footer>
+</body>
+</html>
+
